@@ -2,6 +2,26 @@
 
 Binary packages for Alphnology tools.
 
+## Paloma
+
+Paloma brings the WhatsApp Cloud API to your terminal: send messages and templates,
+and manage your WhatsApp Business setup as code.
+
+```sh
+brew install alphnology/tap/paloma
+paloma --version
+paloma --help
+```
+
+The formula installs the released binary, man pages and Bash, Zsh and Fish
+completions. macOS and Linux are supported on ARM64 and x86-64. Documentation:
+[alphnology/paloma](https://github.com/alphnology/paloma).
+
+```sh
+brew update
+brew upgrade paloma
+```
+
 ## Palomar
 
 Palomar is a local WhatsApp Cloud API emulator with its developer portal and phone
@@ -32,3 +52,7 @@ Automated commits include a sign-off; the workflow does not add a cryptographic 
 Review the release version and validation before merging. The workflow never
 automatically merges updates. Edit the generator in the Palomar repository rather
 than changing the generated formula by hand.
+
+Paloma's formula currently points to its verified `v0.2.0` release. Update its
+version, four release URLs and checksums together when publishing a newer release;
+Paloma's automatic tap updates are not configured by this formula addition.
