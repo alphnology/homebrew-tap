@@ -2,28 +2,28 @@
 class Palomar < Formula
   desc "Local WhatsApp Cloud API emulator"
   homepage "https://github.com/alphnology/palomar"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alphnology/palomar/releases/download/v0.1.1/palomar-v0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f4eeaf52fcba6f57495eb56aa1fa85422f057cbce66c5ec19d4f1bf200e7fa23"
+      url "https://github.com/alphnology/palomar/releases/download/v0.1.2/palomar-v0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "4e84d533696f02dc4da3a2ea64372de2cddba6e49e45cdb0f960a7ab9a8ab496"
     end
     on_intel do
-      url "https://github.com/alphnology/palomar/releases/download/v0.1.1/palomar-v0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5c092f4a20054a44ca106980060fd45f2d1bf6c3a266b9d0ed3e31a30202c9d0"
+      url "https://github.com/alphnology/palomar/releases/download/v0.1.2/palomar-v0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "9e46324104eca6a0da3c2fc9b0ca0cd13c42f3d68a9a8c7252dce08bb248f4d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alphnology/palomar/releases/download/v0.1.1/palomar-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fc0c4304a0aa472c03498ef120ed95887dde9045a544a6314be325d1282ec0f2"
+      url "https://github.com/alphnology/palomar/releases/download/v0.1.2/palomar-v0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "50e23669ec1a18fde6c3eacc725ef20a20482d22789c2ee7fe0acef1778f719a"
     end
     on_intel do
-      url "https://github.com/alphnology/palomar/releases/download/v0.1.1/palomar-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c57d0cae54280abe654de1339523b2d593b5270aca19075d26f7d3cec6c0318a"
+      url "https://github.com/alphnology/palomar/releases/download/v0.1.2/palomar-v0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7ff5bd5b3a64cbedb96b252feea5e07f9948c9efef2b4cf90016120cf69fbd45"
     end
   end
 
